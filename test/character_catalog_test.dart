@@ -5,11 +5,21 @@ import 'package:xxmi_manager/core/character_catalog.dart';
 
 void main() {
   test('contains the current agents and both protagonists', () {
-    expect(zzzCharacterFolders, hasLength(64));
+    expect(zzzCharacterFolders, hasLength(69));
     expect(zzzCharacterFolders, contains('Promeia'));
     expect(
       zzzCharacterFolders,
-      containsAll(['Belle', 'Wise', 'Phoenix Reffaella', 'Severian Lowell']),
+      containsAll([
+        'Belle',
+        'Wise',
+        'Phoenix Reffaella',
+        'Severian Lowell',
+        'Sunbringer',
+        'Robin',
+        'Cecilia Lorei',
+        'Hugie Hermond',
+        'Kafka',
+      ]),
     );
   });
 
@@ -29,6 +39,18 @@ void main() {
     );
   });
 
+  test('stores the new agents and special Fire attribute correctly', () {
+    expect(
+      zzzCharacterInfoFor('Sunbringer')?.attribute,
+      ZzzAttribute.genesisFlare,
+    );
+    expect(zzzCharacterInfoFor('Robin')?.attribute, ZzzAttribute.ether);
+    expect(zzzCharacterInfoFor('Cecilia Lorei')?.attribute, ZzzAttribute.wind);
+    expect(zzzCharacterInfoFor('Hugie Hermond')?.attribute, ZzzAttribute.ice);
+    expect(zzzCharacterInfoFor('Kafka')?.attribute, ZzzAttribute.electric);
+    expect(zzzCharacterInfoFor('Lucy')?.attribute, ZzzAttribute.fire);
+  });
+
   test('every extra outfit has a local portrait', () {
     final allSkins = <String>{};
     for (final entry in zzzSkinFolders.entries) {
@@ -36,7 +58,7 @@ void main() {
         allSkins.add('${entry.key} - $outfit');
       }
     }
-    expect(allSkins, hasLength(31));
+    expect(allSkins, hasLength(34));
     expect(zzzSkinAvatarAssets.keys.toSet(), allSkins);
     final manifest = File('pubspec.yaml').readAsStringSync();
     for (final asset in [

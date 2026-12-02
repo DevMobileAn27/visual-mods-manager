@@ -108,6 +108,7 @@ flutter:
     - assets/characters/billy_kid/
     - assets/characters/burnice_white/
     - assets/characters/caesar_king/
+    - assets/characters/cecilia_lorei/
     - assets/characters/cissia/
     - assets/characters/claret_flint/
     - assets/characters/corin_wickes/
@@ -116,8 +117,10 @@ flutter:
     - assets/characters/evelyn_chevalier/
     - assets/characters/grace_howard/
     - assets/characters/hugo_vlad/
+    - assets/characters/hugie_hermond/
     - assets/characters/jane_doe/
     - assets/characters/ju_fufu/
+    - assets/characters/kafka/
     - assets/characters/koleda_belobog/
     - assets/characters/komano_manato/
     - assets/characters/lighter/
@@ -139,6 +142,7 @@ flutter:
     - assets/characters/qingyi/
     - assets/characters/remielle_dan/
     - assets/characters/rina/
+    - assets/characters/robin/
     - assets/characters/roxy_ifrita_pryce/
     - assets/characters/seed/
     - assets/characters/severian_lowell/
@@ -149,6 +153,7 @@ flutter:
     - assets/characters/sigrid_de_l_azur/
     - assets/characters/starlight_billy_kid/
     - assets/characters/sunna/
+    - assets/characters/sunbringer/
     - assets/characters/trigger/
     - assets/characters/ukinami_yuzuha/
     - assets/characters/velina_airgid/

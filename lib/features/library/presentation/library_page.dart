@@ -435,6 +435,7 @@ Color? _attributeBackground(ZzzAttribute? attribute) => switch (attribute) {
   ZzzAttribute.none => const Color(0xffd7dce3),
   ZzzAttribute.physical => const Color(0xffe9c77b),
   ZzzAttribute.fire => const Color(0xfff2a36f),
+  ZzzAttribute.genesisFlare => const Color(0xfff2a36f),
   ZzzAttribute.ice => const Color(0xff9cd9ea),
   ZzzAttribute.electric => const Color(0xffb8a4e8),
   ZzzAttribute.ether => const Color(0xffc99be6),
